@@ -26,9 +26,6 @@ Set up a Vue project with proxy to connect to backend server.
 - [Connect frontend and backend](https://www.youtube.com/watch?v=FIwH-dAiRp8)
 </details>
 
-## Integrate UI framework
-Setup Vuetify on the front end to create new UI elements. see: [Install Vuetify npm package](https://vuetifyjs.com/en/getting-started/installation/#vue-cli-install)
-
 ## Integrate threejs viewer
 https://github.com/amitlzkpa/aectech2021-3dviewer/tree/checkpoint-3  
 Add a Vue component for a threejs viewer.
@@ -41,6 +38,9 @@ Add a Vue component for a threejs viewer.
 - [Update scene on click](https://www.youtube.com/watch?v=Y7H_m9LScSA)
 - [Load 3D models to the scene](https://www.youtube.com/watch?v=1JtSRkAINkY)
 </details>
+
+## Integrate UI framework
+Setup Vuetify on the front end to create new UI elements. see: [Install Vuetify npm package](https://vuetifyjs.com/en/getting-started/installation/#vue-cli-install)
 
 ---
 # Afternoon Session
@@ -101,3 +101,5 @@ Build out a simple control to toggle the visibility of models.
 - Save the toggle value into a local variable called `isPublic`.
 - Update corresponding record from firestore using value from `isPublic`.
 </details>
+
+## Deploye to firebase hosting
