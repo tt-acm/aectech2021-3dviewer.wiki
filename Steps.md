@@ -1,3 +1,7 @@
+# Morning Session:
+## Walk through
+Walk through the structure of the repo and how to clone it using github desktop.
+
 ## Setup a node server
 https://github.com/amitlzkpa/aectech2021-3dviewer/tree/checkpoint-1  
 Set up the most basic http server.
@@ -22,6 +26,9 @@ Set up a Vue project with proxy to connect to backend server.
 - [Connect frontend and backend](https://www.youtube.com/watch?v=FIwH-dAiRp8)
 </details>
 
+## Integrate UI framework
+Setup Vuetify on the front end to create new UI elements. see: [Install Vuetify npm package](https://vuetifyjs.com/en/getting-started/installation/#vue-cli-install)
+
 ## Integrate threejs viewer
 https://github.com/amitlzkpa/aectech2021-3dviewer/tree/checkpoint-3  
 Add a Vue component for a threejs viewer.
@@ -35,6 +42,9 @@ Add a Vue component for a threejs viewer.
 - [Load 3D models to the scene](https://www.youtube.com/watch?v=1JtSRkAINkY)
 </details>
 
+---
+# Afternoon Session
+
 ## Load 3dm model to the viewer
 Add a sample 3dm model to local directory and load it into the 3js viewer.
 
@@ -45,9 +55,6 @@ Add a sample 3dm model to local directory and load it into the 3js viewer.
 - 3dm loader setup (For converting rhino model elements into 3js objects)
 - Import geometries from local 3dm model
 </details>
-
-## Integrate UI framework
-Setup Vuetify on the front end to create new UI elements. see: [Install Vuetify npm package](https://vuetifyjs.com/en/getting-started/installation/#vue-cli-install)
 
 ## Connect to a firebase setup
 Setup firebase auth, db, and storage for authentication and uploading/downloading models.
