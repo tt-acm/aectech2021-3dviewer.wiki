@@ -13,3 +13,6 @@ Please install the following on your machine before starting.
 - firebase (8.10.0)
 - firebaseui (5.0.0)
 - threejs (0.133.1)
+
+## System Diagram
+![Viewer Workshop System Diagram](https://user-images.githubusercontent.com/19690281/139915786-be909cdf-32d1-4953-97c8-deb9985e0d6b.png)
