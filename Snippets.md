@@ -104,3 +104,202 @@ module.exports = {
 Build vue project for production  
 `npm run build`
 
+Install threejs  
+`npm install three`
+
+ThreeJS Scene Sample  
+https://jsfiddle.net/amitlzkpa/ot698g4d/
+
+Add lights to threejs scene  
+```
+scene.add(new THREE.AmbientLight(0xffffff));
+let light = new THREE.DirectionalLight(0xffffff, 1);
+light.position.set(-20, 40, 0);
+scene.add(light);
+```
+
+Add a threejs sphere to the scene  
+```
+let geometry = new THREE.SphereGeometry(400, 32, 32);
+let material = new THREE.MeshBasicMaterial({
+  color: 0xffff00,
+  wireframe: true
+});
+let sphere = new THREE.Mesh(geometry, material);
+scene.add(sphere);
+```
+
+Add a polar array of threejs spheres  
+```
+for (let j = 1; j < 6; j++) {
+  for (let i = 0; i < 24; i++) {
+    let geometry = new THREE.SphereGeometry(40, 4, 4);
+    let material = new THREE.MeshBasicMaterial({
+      color: 0xffff00,
+      wireframe: true
+    });
+    let sphere = new THREE.Mesh(geometry, material);
+    let r = i / 24;
+    sphere.position.x = Math.cos(r * Math.PI * 2) * (200 * j);
+    sphere.position.z = Math.sin(r * Math.PI * 2) * (200 * j);
+    scene.add(sphere);
+  }
+}
+```
+
+Add a GLTF model to threejs scene  
+```
+import { GLTFLoader } from "three/examples/jsm/loaders/GLTFLoader.js";
+
+...
+
+let sceneObject = new THREE.Object3D();
+let gltfLoader = new GLTFLoader();
+let url = "<YOUR_PATH_TO_MODEL>";
+gltfLoader.load(url, gltf => {
+  let modelData = gltf.scene;
+  sceneObject.add(modelData);
+  scene.add(sceneContent);
+});
+
+```
+
+Add a 3DM model to threejs scene  
+```
+import { Rhino3dmLoader } from "three/examples/jsm/loaders/3DMLoader.js";
+
+...
+
+let sceneObject = new THREE.Object3D();
+let rh3dmLoader = new Rhino3dmLoader();
+rh3dmLoader.setLibraryPath(
+  "https://cdn.jsdelivr.net/npm/rhino3dm@0.15.0-beta/"
+);
+rh3dmLoader.load("<YOUR_PATH_TO_MODEL>", function(model) {
+    sceneObject.add(model);
+    sceneObject.rotation.x = -Math.PI / 2;
+    sceneContent = sceneObject;
+    scene.add(sceneContent);
+  });
+});
+
+```
+
+Add black edges to threejs scene  
+```
+let edgesObj = new THREE.Object3D();
+for ( let i = 0; i < model.children.length; i++ ) {
+  let mesh = model.children[i];
+  let edges = new THREE.EdgesGeometry( mesh.geometry );
+  let line = new THREE.LineSegments( edges, new THREE.LineBasicMaterial( { color: 0x000000 } ) );
+  edgesObj.add( line );
+}
+sceneObject.add(edgesObj);
+```
+
+Empty ThreeJS scene wrapped in a vue component
+<details>
+<summary>See code sample</summary>
+
+```
+// filename: Three.vue
+<template>
+  <div id="wrapper">
+    <div id="container" @mousedown="onMouseDown" @mouseup="onMouseUp"></div>
+  </div>
+</template>
+
+<script>
+import * as THREE from "three";
+import { OrbitControls } from "three/examples/jsm/controls/OrbitControls";
+import { EffectComposer } from "three/examples/jsm/postprocessing/EffectComposer";
+import { RenderPass } from "three/examples/jsm/postprocessing/RenderPass";
+window.THREE = THREE;
+let container, renderer, scene, camera, controls, composer;
+// let sceneContent;
+export default {
+  data() {
+    return {};
+  },
+  methods: {
+    onContainerResize() {
+      camera.aspect = container.clientWidth / container.clientHeight;
+      camera.updateProjectionMatrix();
+      renderer.setSize(container.clientWidth, container.clientHeight);
+    },
+    init() {
+      container = document.getElementById("container");
+      camera = new THREE.PerspectiveCamera(
+        60,
+        container.clientWidth / container.clientHeight,
+        10,
+        10000000
+      );
+      camera.position.set(300, 800, 600);
+      camera.lookAt(new THREE.Vector3());
+      scene = new THREE.Scene();
+      scene.add(camera);
+      renderer = new THREE.WebGLRenderer({ antialias: true });
+      renderer.xr.enabled = true;
+      renderer.setSize(container.clientWidth, container.clientHeight);
+      container.appendChild(renderer.domElement);
+      composer = new EffectComposer(renderer);
+      composer.addPass(new RenderPass(scene, camera));
+      controls = new OrbitControls(camera, renderer.domElement);
+      controls.enableDamping = true;
+      controls.dampingFactor = 0.2;
+      controls.update();
+      window.addEventListener(
+        "resize",
+        () => {
+          this.onContainerResize();
+        },
+        false
+      );
+      this.onContainerResize();
+
+      // uncomment below to add a sphere to scene
+      // let geometry = new THREE.SphereGeometry(400, 32, 32);
+      // let material = new THREE.MeshBasicMaterial({
+      //   color: 0xffff00,
+      //   wireframe: true
+      // });
+      // let sphere = new THREE.Mesh(geometry, material);
+      // scene.add(sphere);
+    },
+    animate() {
+      renderer.setAnimationLoop(() => {
+        controls.update();
+        composer.render();
+        // renderer.render(scene, camera);
+      });
+    },
+    onMouseDown() {},
+    onMouseUp() {}
+  },
+  mounted() {
+    this.init();
+    this.animate();
+    setTimeout(this.loadModel, 2000);
+  }
+};
+</script>
+
+<style scoped>
+#container {
+  width: 100%;
+  height: 100%;
+  padding: 0px;
+  margin: 0px;
+  overflow: hidden;
+}
+#wrapper {
+  width: 100%;
+  height: 100%;
+  margin: 0px;
+  padding: 0px;
+  overflow: hidden;
+}
+</style>
+```
+</details>
