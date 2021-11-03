@@ -130,3 +130,15 @@ Build out a simple control to toggle the visibility of models.
 Check out the branch here: https://github.com/tt-acm/aectech2021-3dviewer/tree/workshop-access-control
 
 ## Deploy to firebase hosting
+- Install firebase CLI by running  `npm install -g firebase-tools`
+- Log in by running `firebase login`
+- Setup hosting by running `firebase init hosting`, then choose one of your firebase project.
+- Answer questions in the following way:
+```
+? What do you want to use as your public directory? dist
+? Configure as a single-page app (rewrite all urls to /index.html)? Yes
+? Set up automatic builds and deploys with GitHub? No
+? File dist/index.html already exists. Overwrite? Yes
+```
+- Firebase init finished running, you can build your project by running `npm run build`, to compile all of your code into the dist folder.
+- Finally, deploy your website by running `firebase deploy --only hosting` !
