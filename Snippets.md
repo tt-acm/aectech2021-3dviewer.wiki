@@ -1,39 +1,39 @@
 
-Navigate to a directory  
+### Navigate to a directory  
 `cd "<FULL_PATH_TO_DIRECTORY>"`
 
-Initialize a node project  
+### Initialize a node project  
 `npm init`
 
 
-Initialize a git repo  
+### Initialize a git repo  
 `git init`
 
 
-Setup a git remote  
+### Setup a git remote  
 `git remote add origin "<YOUR_REPO_URL>"`
 
 
-Add all changed files  
+### Add all changed files  
 `git add --a`
 
 
-Make a git commit  
+### Make a git commit  
 `git commit -m "<YOUR_COMMIT_MESSAGE>"`
 
 
-Push changes to remote  
+### Push changes to remote  
 `git push`
 
 
-Push changes and link branches  
+### Push changes and link branches  
 `git push -u origin <YOUR_BRANCH_NAME>`
 
 
-Create an empty file  
+### Create an empty file  
 `echo "" > <FILENAME_WITH_EXTENSION>`
 
-Basic nodejs server  
+### Basic nodejs server  
 ```
 const http = require('http');
 
@@ -46,19 +46,19 @@ const server = http.createServer(requestListener);
 server.listen(8080);
 ```
 
-Install vue cli globally  
+### Install vue cli globally  
 `npm install -g @vue/cli`
 
-Setup a vue project in an existing npm project  
+### Setup a vue project in an existing npm project  
 `vue create .`
 
-Start vue development server  
+### Start vue development server  
 `npm run serve`
 
-Install backend packages  
+### Install backend packages  
 `npm install concurrently dotenv express nodemon body-parser`
 
-Sample express server  
+### Sample express server  
 ```
 require("dotenv").config();
 const express = require("express");
@@ -83,7 +83,7 @@ app.listen(PORT, () => {
 });
 ```
 
-Vue config file  
+### Vue config file  
 ```
 require("dotenv").config();
 
@@ -101,16 +101,16 @@ module.exports = {
 };
 ```
 
-Build vue project for production  
+### Build vue project for production  
 `npm run build`
 
-Install threejs  
+### Install threejs  
 `npm install three`
 
-ThreeJS Scene Sample  
+### ThreeJS Scene Sample  
 https://jsfiddle.net/amitlzkpa/ot698g4d/
 
-Add lights to threejs scene  
+### Add lights to threejs scene  
 ```
 scene.add(new THREE.AmbientLight(0xffffff));
 let light = new THREE.DirectionalLight(0xffffff, 1);
@@ -118,7 +118,7 @@ light.position.set(-20, 40, 0);
 scene.add(light);
 ```
 
-Add a threejs sphere to the scene  
+### Add a threejs sphere to the scene  
 ```
 let geometry = new THREE.SphereGeometry(400, 32, 32);
 let material = new THREE.MeshBasicMaterial({
@@ -129,7 +129,7 @@ let sphere = new THREE.Mesh(geometry, material);
 scene.add(sphere);
 ```
 
-Add a polar array of threejs spheres  
+### Add a polar array of threejs spheres  
 ```
 for (let j = 1; j < 6; j++) {
   for (let i = 0; i < 24; i++) {
@@ -147,7 +147,7 @@ for (let j = 1; j < 6; j++) {
 }
 ```
 
-Add a GLTF model to threejs scene  
+### Add a GLTF model to threejs scene  
 ```
 import { GLTFLoader } from "three/examples/jsm/loaders/GLTFLoader.js";
 
@@ -164,7 +164,7 @@ gltfLoader.load(url, gltf => {
 
 ```
 
-Add a 3DM model to threejs scene  
+### Add a 3DM model to threejs scene  
 ```
 import { Rhino3dmLoader } from "three/examples/jsm/loaders/3DMLoader.js";
 
@@ -185,7 +185,7 @@ rh3dmLoader.load("<YOUR_PATH_TO_MODEL>", function(model) {
 
 ```
 
-Add black edges to threejs scene  
+### Add black edges to threejs scene  
 ```
 let edgesObj = new THREE.Object3D();
 for ( let i = 0; i < model.children.length; i++ ) {
@@ -197,7 +197,7 @@ for ( let i = 0; i < model.children.length; i++ ) {
 sceneObject.add(edgesObj);
 ```
 
-Empty ThreeJS scene wrapped in a vue component
+### Empty ThreeJS scene wrapped in a vue component
 <details>
 <summary>See code sample</summary>
 
