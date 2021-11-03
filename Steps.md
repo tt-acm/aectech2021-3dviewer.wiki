@@ -63,6 +63,8 @@ Add a sample 3dm model to local directory and load it into the 3js viewer.
 - Import geometries from local 3dm model
 </details>
 
+Check out the branch here: https://github.com/tt-acm/aectech2021-3dviewer/tree/dev-3dm-loader
+
 ## Connect to a firebase setup
 Setup firebase auth, db, and storage for authentication and uploading/downloading models.
 
