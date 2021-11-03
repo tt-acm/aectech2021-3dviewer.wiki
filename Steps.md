@@ -93,7 +93,9 @@ Build an upload UI, and then upload the referenced file to firebase storage.
 <summary>Click to see the steps</summary>
 
 - Implement Vuetify's [file upload UI](https://vuetifyjs.com/en/components/file-inputs/) to dashboard.vue 
-- Upload selected rhino file to firebase storage, and save the record in firestore(Database).
+- Entire [upload dialog](https://github.com/tt-acm/aectech2021-3dviewer/wiki/Snippets#upload-dialog)
+- Upload selected rhino file to firebase storage
+- Save the record in firestore(Database).
 </details>
 
 ## Download a 3dm model into the viewer
