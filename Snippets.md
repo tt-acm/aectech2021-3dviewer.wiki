@@ -400,3 +400,32 @@ db.collection("cities").add({
     console.error("Error adding document: ", error);
 });
 ```
+
+### File Loading Dialog
+```
+<v-dialog v-model="showModelLoaderDialog" width="500">
+  <v-card>
+    <v-card-title class="text-h5 grey lighten-2">
+      Load Existing Model
+    </v-card-title>
+
+    <v-data-table
+      :headers="LoadingTableHeaders"
+      :items="existingModels"
+      :items-per-page="itemsPerPage"
+      class="elevation-1"
+    >
+      <template v-slot:item.isPublic="{ item }">
+        <v-icon small v-if="item.isPublic"> mdi-check</v-icon>
+      </template> 
+
+      <template v-slot:item.loadingAction="{ item }">
+        <v-icon small @click="setCurrentModel(item)"> mdi-plus-circle</v-icon>
+      </template>         
+    </v-data-table>
+
+    <v-progress-linear v-show="modelLoading" color="deep-purple accent-4" indeterminate rounded height="6"></v-progress-linear>
+    <v-divider></v-divider>
+  </v-card>
+</v-dialog>
+```
