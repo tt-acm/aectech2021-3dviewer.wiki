@@ -12,7 +12,7 @@ Soft introduction to git, github, web-apps and workshop content.
 </details>
 
 ## Setup a node server
-https://github.com/amitlzkpa/aectech2021-3dviewer/tree/checkpoint-1  
+https://github.com/tt-acm/aectech2021-3dviewer/tree/workshop-node-server  
 Set up the most basic http server.
 
 <details>
@@ -24,7 +24,7 @@ Set up the most basic http server.
 </details>
 
 ## Setup a Vue project
-https://github.com/amitlzkpa/aectech2021-3dviewer/tree/checkpoint-2  
+https://github.com/tt-acm/aectech2021-3dviewer/tree/workshop-vue-setup  
 Set up a Vue project with proxy to connect to backend server.
 
 <details>
@@ -36,7 +36,7 @@ Set up a Vue project with proxy to connect to backend server.
 </details>
 
 ## Integrate threejs viewer
-https://github.com/amitlzkpa/aectech2021-3dviewer/tree/checkpoint-3  
+https://github.com/tt-acm/aectech2021-3dviewer/tree/workshop-threejs-setup  
 Add a Vue component for a threejs viewer.
 
 <details>
