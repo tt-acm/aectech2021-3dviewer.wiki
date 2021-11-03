@@ -119,7 +119,8 @@ Retrieve an uploaded 3dm model from firebase storage, and load it into the viewe
 - Load the downloaded rhino file into the viewer.
 </details>
 
-Note: you might run into CORS error while downloading the file in the browser, check out [this documentation](https://firebase.google.com/docs/storage/web/download-files#cors_configuration) or our snippets (in case if you failed to download Google Cloud SDK).
+Note: you might run into CORS error while downloading the file in the browser, check out [this documentation](https://firebase.google.com/docs/storage/web/download-files#cors_configuration) or our snippets (in case if you failed to download Google Cloud SDK). A walkthrough video is also available at the link below.  
+[AECTech2021 Workshop - Firebase storage CORS settings](https://youtu.be/MeiDNhehStY)
 
 Check out the branch here: https://github.com/tt-acm/aectech2021-3dviewer/tree/workshop-storage-setup
 
