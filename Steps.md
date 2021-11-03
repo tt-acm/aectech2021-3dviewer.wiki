@@ -18,9 +18,31 @@ Set up the most basic http server.
 <details>
 <summary>Click to see the steps</summary>
 
-- [Set up a node project](https://www.youtube.com/watch?v=GDzM9iZ7eKI&start=0)
-- [Initialize git repository](https://www.youtube.com/watch?v=GDzM9iZ7eKI&start=36)
-- [Set up a node server](https://www.youtube.com/watch?v=GDzM9iZ7eKI&start=128)
+### Set up a node project
+[Video](https://www.youtube.com/watch?v=GDzM9iZ7eKI&start=0)
+<details>
+<summary>Code snippets</summary>
+Navigate to a directory  
+`cd "<FULL_PATH_TO_REPO>"`  
+
+Initialize a node project  
+`npm init`  
+
+Initialize a git repo  
+`git init`  
+</details>
+
+### Initialize git repository
+[Video](https://www.youtube.com/watch?v=GDzM9iZ7eKI&start=36)
+<details>
+<summary>Code snippets</summary>
+</details>
+
+### Set up a node server
+[Video](https://www.youtube.com/watch?v=GDzM9iZ7eKI&start=128)
+<details>
+<summary>Code snippets</summary>
+</details>
 </details>
 
 ## Setup a Vue project
