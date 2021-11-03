@@ -32,3 +32,16 @@ Push changes and link branches
 
 Create an empty file  
 `echo "" > index.js`
+
+Basic nodejs server  
+```
+const http = require('http');
+
+const requestListener = function (req, res) {
+  res.writeHead(200);
+  res.end('Hello, World!');
+}
+
+const server = http.createServer(requestListener);
+server.listen(8080);
+```
