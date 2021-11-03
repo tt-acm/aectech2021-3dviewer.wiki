@@ -371,3 +371,16 @@ export default {
         </v-card>
       </v-dialog>
 ```
+
+### Upload a file to storage
+Documentation: 
+```
+const ref = firebase.storage().ref().child('some-child');
+
+var bytes = new Uint8Array([0x48, 0x65, 0x6c, 0x6c, 0x6f, 0x2c, 0x20, 0x77, 0x6f, 0x72, 0x6c, 0x64, 0x21]);
+ref.put(bytes).then((snapshot) => {
+  console.log('Uploaded an array!');
+});
+```
+Our implementation:
+`this.fbStorage.child('models/' +  this.filesForUpload[0].name).put(this.filesForUpload[0])`
