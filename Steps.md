@@ -152,3 +152,5 @@ Check out the branch here: https://github.com/tt-acm/aectech2021-3dviewer/tree/w
 ```
 - Firebase init finished running, you can build your project by running `npm run build`, to compile all of your code into the dist folder.
 - Finally, deploy your website by running `firebase deploy --only hosting` !
+
+[Enable third party cookies for Google login](https://youtu.be/_Lp6Z9Npr74)
