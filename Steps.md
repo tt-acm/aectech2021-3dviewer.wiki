@@ -42,6 +42,10 @@ Add a Vue component for a threejs viewer.
 ## Integrate UI framework
 Setup Vuetify on the front end to create new UI elements. see: [Install Vuetify npm package](https://vuetifyjs.com/en/getting-started/installation/#vue-cli-install)
 
+Check out the branch here: https://github.com/tt-acm/aectech2021-3dviewer/tree/dev-vuetify-setup
+
+## Beautify 3js viewer
+Setup UI elements for updating viewer settings.
 ---
 # Afternoon Session
 
