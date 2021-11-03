@@ -23,6 +23,8 @@ Set up the most basic http server.
 </details>
 
 Check out the branch here: https://github.com/tt-acm/aectech2021-3dviewer/tree/workshop-node-server  
+`npm i`  
+`npm start`  
 
 ## Setup a Vue project
 Set up a Vue project with proxy to connect to backend server.  
@@ -36,6 +38,8 @@ Set up a Vue project with proxy to connect to backend server.
 </details>
 
 Check out the branch here: https://github.com/tt-acm/aectech2021-3dviewer/tree/workshop-vue-setup  
+`npm i`  
+`npm run dev`  
 
 ## Integrate threejs viewer
 Add a Vue component for a threejs viewer.
