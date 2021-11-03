@@ -1,6 +1,15 @@
 # Morning Session:
-## Walk through
-Walk through the structure of the repo and how to clone it using github desktop.
+## Introduction
+Soft introduction to git, github, web-apps and workshop content.
+<details>
+<summary>Click to see more info</summary>
+
+- Introductions
+- Workshop scope
+- Software requirements and account setups
+- Project repo, timeline and checkpoints
+- Git, Github and Github desktop
+</details>
 
 ## Setup a node server
 https://github.com/amitlzkpa/aectech2021-3dviewer/tree/checkpoint-1  
