@@ -11,6 +11,8 @@ Soft introduction to git, github, web-apps and workshop content.
 - Git, Github and Github desktop
 </details>
 
+Check out the branch here: https://github.com/tt-acm/aectech2021-3dviewer/tree/workshop-start
+
 ## Setup a node server
 Set up the most basic http server.  
 
