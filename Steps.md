@@ -80,8 +80,9 @@ Setup firebase auth, db, and storage for authentication and uploading/downloadin
 <details>
 <summary>Click to see the steps</summary>
 
-- Install firebase(v8), firebaseui npm package.
+- Install firebase(v8), firebaseui(v5) npm package. `npm install firebase@8.10.0 firebaseui@5.0.0`
 - Add firebase reference to vue store.
+- Consume Firebase Auth for authentication, see [here](https://firebase.google.com/docs/auth/web/firebaseui)
 - Consume these references on main dashboard.vue file.
 </details>
 
@@ -120,4 +121,4 @@ Build out a simple control to toggle the visibility of models.
 - Update corresponding record from firestore using value from `isPublic`.
 </details>
 
-## Deploye to firebase hosting
+## Deploy to firebase hosting
