@@ -429,3 +429,32 @@ db.collection("cities").add({
   </v-card>
 </v-dialog>
 ```
+
+### Get all records in DB collection
+```
+var docRef = db.collection("cities");
+
+docRef.get().then((doc) => {
+    if (doc.exists) {
+        console.log("Document data:", doc.data());
+    } else {
+        // doc.data() will be undefined in this case
+        console.log("No such document!");
+    }
+}).catch((error) => {
+    console.log("Error getting document:", error);
+});
+```
+
+### Get Download URL from Storage
+```
+storageRef.child('images/stars.jpg').getDownloadURL()
+  .then((url) => {
+  })
+  .catch((error) => {
+    // Handle any errors
+  });
+```
+
+### Configuring CORS Settings
+- 
