@@ -44,8 +44,11 @@ Setup Vuetify on the front end to create new UI elements. see: [Install Vuetify 
 
 Check out the branch here: https://github.com/tt-acm/aectech2021-3dviewer/tree/dev-vuetify-setup
 
-## Beautify 3js viewer
+## 3js Viewer Settings
 Setup UI elements for updating viewer settings.
+
+Check out the branch here: https://github.com/tt-acm/aectech2021-3dviewer/tree/dev-viewer-settings
+
 ---
 # Afternoon Session
 
