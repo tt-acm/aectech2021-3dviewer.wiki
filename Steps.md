@@ -122,9 +122,11 @@ Build out a simple control to toggle the visibility of models.
 <details>
 <summary>Click to see the steps</summary>
 
-- Create a toggle for model visibility using [Vuetify Switches](https://vuetifyjs.com/en/components/switches/).
+- Create a toggle for model visibility using [Vuetify Switches](https://vuetifyjs.com/en/components/switches/). [See snippets](https://github.com/tt-acm/aectech2021-3dviewer/wiki/Snippets#model-sharing-dialog)
 - Save the toggle value into a local variable called `isPublic`.
-- Update corresponding record from firestore using value from `isPublic`.
+- Update the corresponding record from firestore using value from `isPublic`. [See snippets](https://github.com/tt-acm/aectech2021-3dviewer/wiki/Snippets#update-a-db-record)
 </details>
+
+Check out the branch here: https://github.com/tt-acm/aectech2021-3dviewer/tree/workshop-access-control
 
 ## Deploy to firebase hosting
