@@ -458,3 +458,26 @@ storageRef.child('images/stars.jpg').getDownloadURL()
 
 ### Configuring CORS Settings
 - 
+
+### Model Sharing Dialog
+```
+<v-dialog v-model="showSharingDialog" width="500">
+  <v-card>
+    <v-card-title class="text-h5 grey lighten-2">
+      Manage Access
+    </v-card-title>
+
+    <v-card-text v-if="loadedModel">
+      <v-switch v-model="loadedModel.isPublic" label="Make this model public?" ></v-switch>            
+    </v-card-text>
+         
+    <v-progress-linear v-show="modelLoading" color="deep-purple accent-4" indeterminate rounded height="6"></v-progress-linear>
+    <v-divider></v-divider>
+
+    <v-card-actions>
+      <v-spacer></v-spacer>            
+      <v-btn color="primary" text @click="saveSharingSettings()"> Save </v-btn>            
+    </v-card-actions>
+  </v-card>
+</v-dialog>
+```
