@@ -99,21 +99,22 @@ Build an upload UI, and then upload the referenced file to firebase storage.
 - Save the record in firestore(Database). [Code Snippets](https://github.com/tt-acm/aectech2021-3dviewer/wiki/Snippets#insert-a-db-record)
 </details>
 
-Check out the branch here: https://github.com/tt-acm/aectech2021-3dviewer/tree/workshop-storage-setup
-
 ## Download a 3dm model into the viewer
 Retrieve an uploaded 3dm model from firebase storage, and load it into the viewer.
 
 <details>
 <summary>Click to see the steps</summary>
 
-- Create a table of uploaded models using [Vuetify components](https://vuetifyjs.com/en/components/data-tables/).
+- Create a dialog showing all available models
 - Use id extracted from user-selected model to find the corresponding record in firestore(database)
-- Retrieve a link to download from such database record.
+- Retrieve a link to download from such database record. [See Snippets](https://firebase.google.com/docs/storage/web/download-files#cors_configuration)
 - Setup correct firebase storage permission to bypass CORS error to enable download directly from our vue front end.
-- Download the rhino file into memory.
-- Load the rhino file into the viewer.
+- Load the downloaded rhino file into the viewer.
 </details>
+
+Note: you might run into CORS error while downloading the file in the browser, check out [this documentation](https://firebase.google.com/docs/storage/web/download-files#cors_configuration) or our snippets (in case if you failed to download Google Cloud SDK).
+
+Check out the branch here: https://github.com/tt-acm/aectech2021-3dviewer/tree/workshop-storage-setup
 
 ## Manage sharing and access control through firebase db
 Build out a simple control to toggle the visibility of models.
