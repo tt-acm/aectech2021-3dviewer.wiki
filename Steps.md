@@ -12,8 +12,7 @@ Soft introduction to git, github, web-apps and workshop content.
 </details>
 
 ## Setup a node server
-https://github.com/tt-acm/aectech2021-3dviewer/tree/workshop-node-server  
-Set up the most basic http server.
+Set up the most basic http server.  
 
 <details>
 <summary>Click to see the steps</summary>
@@ -23,9 +22,10 @@ Set up the most basic http server.
 - [Set up a node server](https://www.youtube.com/watch?v=GDzM9iZ7eKI&start=128)
 </details>
 
+Check out the branch here: https://github.com/tt-acm/aectech2021-3dviewer/tree/workshop-node-server  
+
 ## Setup a Vue project
-https://github.com/tt-acm/aectech2021-3dviewer/tree/workshop-vue-setup  
-Set up a Vue project with proxy to connect to backend server.
+Set up a Vue project with proxy to connect to backend server.  
 
 <details>
 <summary>Click to see the steps</summary>
@@ -35,8 +35,9 @@ Set up a Vue project with proxy to connect to backend server.
 - [Connect frontend and backend](https://www.youtube.com/watch?v=FIwH-dAiRp8)
 </details>
 
+Check out the branch here: https://github.com/tt-acm/aectech2021-3dviewer/tree/workshop-vue-setup  
+
 ## Integrate threejs viewer
-https://github.com/tt-acm/aectech2021-3dviewer/tree/workshop-threejs-setup  
 Add a Vue component for a threejs viewer.
 
 <details>
@@ -47,6 +48,8 @@ Add a Vue component for a threejs viewer.
 - [Update scene on click](https://www.youtube.com/watch?v=Y7H_m9LScSA)
 - [Load 3D models to the scene](https://www.youtube.com/watch?v=1JtSRkAINkY)
 </details>
+
+Check out the branch here: https://github.com/tt-acm/aectech2021-3dviewer/tree/workshop-threejs-setup  
 
 ## Integrate UI framework
 Setup Vuetify on the front end to create new UI elements. see: [Install Vuetify npm package](https://vuetifyjs.com/en/getting-started/installation/#vue-cli-install)
