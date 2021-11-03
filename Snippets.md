@@ -481,3 +481,20 @@ storageRef.child('images/stars.jpg').getDownloadURL()
   </v-card>
 </v-dialog>
 ```
+
+### Update a db Record
+```
+var washingtonRef = db.collection("cities").doc("DC");
+
+// Set the "capital" field of the city 'DC'
+washingtonRef.update({
+    capital: true
+})
+.then(() => {
+    console.log("Document successfully updated!");
+})
+.catch((error) => {
+    // The document probably doesn't exist.
+    console.error("Error updating document: ", error);
+});
+```
