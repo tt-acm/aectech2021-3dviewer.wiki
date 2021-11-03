@@ -384,3 +384,19 @@ ref.put(bytes).then((snapshot) => {
 ```
 Our implementation:
 `this.fbStorage.child('models/' +  this.filesForUpload[0].name).put(this.filesForUpload[0])`
+
+### Insert a DB record
+Documentation:
+```
+// Add a new document with a generated id.
+db.collection("cities").add({
+    name: "Tokyo",
+    country: "Japan"
+})
+.then((docRef) => {
+    console.log("Document written with ID: ", docRef.id);
+})
+.catch((error) => {
+    console.error("Error adding document: ", error);
+});
+```
