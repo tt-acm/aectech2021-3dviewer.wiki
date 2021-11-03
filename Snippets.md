@@ -1,6 +1,6 @@
 
 Navigate to a directory  
-`cd "<FULL_PATH_TO_REPO>"`
+`cd "<FULL_PATH_TO_DIRECTORY>"`
 
 Initialize a node project  
 `npm init`
@@ -31,7 +31,7 @@ Push changes and link branches
 
 
 Create an empty file  
-`echo "" > index.js`
+`echo "" > <FILENAME_WITH_EXTENSION>`
 
 Basic nodejs server  
 ```
