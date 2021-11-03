@@ -83,8 +83,10 @@ Setup firebase auth, db, and storage for authentication and uploading/downloadin
 - Install firebase(v8), firebaseui(v5) npm package. `npm install firebase@8.10.0 firebaseui@5.0.0`
 - Add firebase reference to vue store.
 - Consume Firebase Auth for authentication, see [here](https://firebase.google.com/docs/auth/web/firebaseui)
-- Consume these references on main dashboard.vue file.
+- Consume these references on SiteNav.vue for authentication.
 </details>
+
+Check out the branch here: https://github.com/tt-acm/aectech2021-3dviewer/tree/workshop-firebase-setup
 
 ## Upload a 3dm model
 Build an upload UI, and then upload the referenced file to firebase storage.
@@ -92,11 +94,12 @@ Build an upload UI, and then upload the referenced file to firebase storage.
 <details>
 <summary>Click to see the steps</summary>
 
-- Implement Vuetify's [file upload UI](https://vuetifyjs.com/en/components/file-inputs/) to dashboard.vue 
-- Entire [upload dialog](https://github.com/tt-acm/aectech2021-3dviewer/wiki/Snippets#upload-dialog)
-- Upload selected rhino file to firebase storage
-- Save the record in firestore(Database).
+- Implement Vuetify's [file upload UI](https://vuetifyjs.com/en/components/file-inputs/) to dashboard.vue. Entire upload dialog can be found [here](https://github.com/tt-acm/aectech2021-3dviewer/wiki/Snippets#upload-dialog)
+- Upload selected rhino file to firebase storage. [Code Snippets](https://github.com/tt-acm/aectech2021-3dviewer/wiki/Snippets#upload-a-file-to-storage)
+- Save the record in firestore(Database). [Code Snippets](https://github.com/tt-acm/aectech2021-3dviewer/wiki/Snippets#insert-a-db-record)
 </details>
+
+Check out the branch here: https://github.com/tt-acm/aectech2021-3dviewer/tree/workshop-storage-setup
 
 ## Download a 3dm model into the viewer
 Retrieve an uploaded 3dm model from firebase storage, and load it into the viewer.
@@ -109,7 +112,7 @@ Retrieve an uploaded 3dm model from firebase storage, and load it into the viewe
 - Retrieve a link to download from such database record.
 - Setup correct firebase storage permission to bypass CORS error to enable download directly from our vue front end.
 - Download the rhino file into memory.
-- Load the rhino file into the viwer.
+- Load the rhino file into the viewer.
 </details>
 
 ## Manage sharing and access control through firebase db
