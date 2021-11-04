@@ -197,6 +197,49 @@ for ( let i = 0; i < model.children.length; i++ ) {
 sceneObject.add(edgesObj);
 ```
 
+### Zoom All
+```
+onBtnClickZoomAll() {
+      if (!sceneContent) return;
+      // ref: https://discourse.threejs.org/t/camera-zoom-to-fit-object/936/3
+      const offset = 1.25;
+      const boundingBox = new THREE.Box3();
+      boundingBox.setFromObject(sceneContent);
+      const center = new THREE.Vector3();
+      boundingBox.getCenter(center);
+      const size = new THREE.Vector3();
+      boundingBox.getSize(size);
+      const maxDim = Math.max(size.x, size.y, size.z);
+      const fov = camera.fov * (Math.PI / 180);
+      let cameraZ = Math.abs((maxDim / 4) * Math.tan(fov * 2));
+      cameraZ *= offset;
+      camera.position.z = cameraZ;
+      const minZ = boundingBox.min.z;
+      const cameraToFarEdge = minZ < 0 ? -minZ + cameraZ : cameraZ - minZ;
+      camera.far = cameraToFarEdge * 10;
+      camera.updateProjectionMatrix();
+      if (controls) {
+        controls.target = center;
+        controls.maxDistance = cameraToFarEdge * 2;
+        controls.saveState();
+      } else {
+        camera.lookAt(center);
+      }
+    },
+```
+
+### Toggle Grid Visibility
+```
+updateGridVisibility() {
+      if (groundGrid) scene.remove(groundGrid);
+      if (this.gridVisibility) {
+        let gg = new THREE.GridHelper(10000, 100);
+        scene.add(gg);
+        groundGrid = gg;
+      }
+    }
+```
+
 ### Empty ThreeJS scene wrapped in a vue component
 <details>
 <summary>See code sample</summary>
