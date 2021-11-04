@@ -304,6 +304,84 @@ export default {
 ```
 </details>
 
+### Initialize FirebaseUI
+```
+// Initialize the FirebaseUI Widget using Firebase.
+var ui = new firebaseui.auth.AuthUI(firebase.auth());
+```
+
+### Login/out UI
+```
+<div style="z-index: 12;top: 10px;right: 10px; position: absolute;">
+  <!-- Login button -->
+  <v-btn v-show="!user" @click="showLoginOptions = !showLoginOptions" color="success">
+    Login
+  </v-btn>
+
+  <!-- User avatar after login -->
+  <v-menu v-if="user" open-on-hover offset-y>
+    <template v-slot:activator="{ on, attrs }">
+      <v-btn v-bind="attrs" v-on="on" icon>
+        <v-avatar color="red">
+          <span class="white--text text-h5">{{user.displayName | getNameInitials}}</span>
+        </v-avatar>
+      </v-btn>
+    </template>
+
+    <!-- Dropdown for logout -->
+    <v-list>
+      <v-list-item>
+        <v-list-item-title>
+          <a @click="signoutButtonPressed">Logout </a>                
+        </v-list-item-title>
+      </v-list-item>
+    </v-list>
+  </v-menu>
+</div> 
+```
+
+### Create container for Auth interface
+`<section id="firebaseui-auth-container" ></section> `
+
+### Render the FirebaseUI Auth interface, using Oauth Provider
+```
+ui.start('#firebaseui-auth-container', {
+  signInOptions: [
+    // List of OAuth providers supported.
+    firebase.auth.GoogleAuthProvider.PROVIDER_ID,
+    firebase.auth.FacebookAuthProvider.PROVIDER_ID,
+    firebase.auth.TwitterAuthProvider.PROVIDER_ID,
+    firebase.auth.GithubAuthProvider.PROVIDER_ID
+  ],
+  // Other config options...
+});
+```
+
+### Get the currently signed-in user
+```
+firebase.auth().onAuthStateChanged((user) => {
+  if (user) {
+    // User is signed in, see docs for a list of available properties
+    // https://firebase.google.com/docs/reference/js/firebase.User
+    var uid = user.uid;
+    // ...
+  } else {
+    // User is signed out
+    // ...
+  }
+});
+```
+
+### Sign out
+```
+firebase.auth().signOut().then(() => {
+  // Sign-out successful.
+  console.log("Sign-out successful");
+}).catch((error) => {
+  // An error happened.
+});
+```
+
 ### Uploading/ loading/ sharing UI
 ```
 <!-- Buttons for uploading/ loading/ sharing models -->
