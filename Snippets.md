@@ -564,3 +564,16 @@ washingtonRef.update({
     console.error("Error updating document: ", error);
 });
 ```
+
+### Firebase Storage Rule Setup
+```
+rules_version = '2';
+service firebase.storage {
+  match /b/{bucket}/o {
+    match /{allPaths=**} {
+      allow read;
+      allow write: if request.auth != null;
+    }
+  }
+}
+```
